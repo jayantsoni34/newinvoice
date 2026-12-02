@@ -1,7 +1,7 @@
 {
   "name": "user-attendance-backend",
   "version": "1.0.0",
-  "main": "index.js",
+  "main": "newinvoice.js",
   "scripts": {
     "start": "concurrently \"node collection.js\" \"node expenses.js\" \"node sales.js\""
   },
