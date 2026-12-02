@@ -1,0 +1,11 @@
+{
+  "name": "user-attendance-api",
+  "main": "server2.js",
+  "compatibility_date": "2026-09-03",
+  "compatibility_flags": ["nodejs_compat"],
+  "vars": {
+    "MONGODB_DATA_API_URL": "https://mongodb-api.com",
+    "MONGODB_CLUSTER_NAME": "Cluster0",
+    "MONGODB_DATABASE_NAME": "attendanceDB"
+  }
+}
